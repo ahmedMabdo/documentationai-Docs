@@ -1,0 +1,94 @@
+---
+title: System Configuration
+description: Learn how to configure system settings, customize workflows, and manage company-specific preferences.
+---
+
+## Overview
+
+You configure your Hadafsolutions system to match your company's operations. Proper setup ensures accurate reporting, secure access, and streamlined processes across all modules.
+
+<Callout kind="info">
+  Always back up your current configuration before making major changes to company profile or workflow settings.
+</Callout>
+
+## Company Profile and Localization
+
+Set your company details and regional preferences first. These settings affect invoices, reports, and date formats throughout the ERP.
+
+```javascript
+const companyConfig = {
+  name: "Hadafsolutions",
+  taxId: "123456789",
+  currency: "EGP",
+  timezone: "Africa/Cairo",
+  language: "ar"
+};
+```
+
+Use the following parameters to update your profile:
+
+<ParamField body="companyName" param-type="string" required="true">
+  Your official company name as it appears on documents.
+</ParamField>
+
+<ParamField body="defaultCurrency" param-type="string" required="true">
+  Base currency for all financial transactions.
+</ParamField>
+
+## User Permissions and Access Control
+
+Control who can view or modify data by creating roles and assigning permissions.
+
+<Tabs>
+  <Tab title="Admin" icon="shield">
+    Full access to all modules including system configuration and user management.
+  </Tab>
+  <Tab title="Accountant" icon="book-open">
+    Access to general ledger, cash management, and reporting only.
+  </Tab>
+  <Tab title="HR Manager" icon="users">
+    Manage employees, payroll, and attendance records.
+  </Tab>
+</Tabs>
+
+## Custom Fields and Workflow Automation
+
+Extend standard forms with custom fields and automate routine tasks using rules.
+
+<Steps>
+  <Step title="Add Custom Field">
+    Navigate to Settings and select the module you want to extend.
+  </Step>
+  <Step title="Define Rule">
+    Create a workflow that triggers when a field value changes.
+  </Step>
+  <Step title="Test Automation">
+    Run a sample transaction to verify the rule executes correctly.
+  </Step>
+</Steps>
+
+## Data Import and Backup Options
+
+You can import existing data or schedule regular backups to protect your records.
+
+<CodeGroup tabs="JSON,CSV">
+```json
+{
+  "importType": "customers",
+  "fileUrl": "https://api.example.com/imports/customers.json",
+  "mapping": {
+    "name": "customer_name",
+    "email": "contact_email"
+  }
+}
+```
+```csv
+name,email,phone
+Ahmed Hassan,ahmed@company.com,01001234567
+Sara Mohamed,sara@company.com,01009876543
+```
+</CodeGroup>
+
+<Expandable title="Advanced Backup Settings" default-open="false">
+  Configure retention periods and storage locations for automated backups.
+</Expandable>

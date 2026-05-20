@@ -1,0 +1,94 @@
+---
+title: Core Modules Overview
+description: Explore the main functional modules including accounting, HR, construction, logistics, and real estate management.
+---
+
+## Overview
+
+Hadafsolutions provides a comprehensive ERP platform that helps you manage core business operations across multiple sectors. You start by activating the modules that match your workflow, then configure each one to fit your specific processes.
+
+<Callout kind="info">
+  Begin with the General Accounting module to establish your financial foundation before enabling other areas.
+</Callout>
+
+## Available Modules
+
+You can enable modules independently. Each one integrates with the others through a shared data layer.
+
+<Columns cols={2}>
+  <Card title="General Accounting" icon="book-open" href="#general-accounting">
+    Manage ledgers, financial statements, and compliance reporting in one place.
+  </Card>
+  <Card title="Payroll & HR" icon="users" href="#payroll-human-resources">
+    Handle employee records, payroll cycles, and performance tracking.
+  </Card>
+  <Card title="Construction" icon="hard-hat" href="#construction-contracting">
+    Track projects, contracts, and resource allocation for contracting work.
+  </Card>
+  <Card title="Logistics & Real Estate" icon="truck" href="#logistics-real-estate">
+    Monitor inventory movement and property management operations.
+  </Card>
+</Columns>
+
+## General Accounting
+
+You configure your chart of accounts and set up automated journal entries. The module supports multi-currency transactions and generates reports that meet local regulations.
+
+<Tabs>
+  <Tab title="Dashboard" icon="bar-chart">
+    View real-time balances and aging reports directly from the main screen.
+  </Tab>
+  <Tab title="Reports" icon="file-text">
+    Export trial balances or income statements in PDF or Excel formats.
+  </Tab>
+</Tabs>
+
+## Payroll and Human Resources
+
+You define salary structures, manage employee contracts, and run monthly payroll cycles with tax calculations built in.
+
+````jsx
+<Step title="Configure Salary Structure" icon="settings">
+  Open the HR settings and create pay grades. Add allowances such as housing and transportation.
+</Step>
+<Step title="Run Payroll" icon="play">
+  Select the payroll period and review calculated amounts before final approval.
+</Step>
+````
+
+## Construction and Contracting
+
+The module lets you create project budgets, track change orders, and monitor subcontractor progress.
+
+<Expandable title="Project Setup Example" default-open="false">
+  Create a new project record and assign cost centers. Link purchase orders directly to the project budget so you can track variances in real time.
+</Expandable>
+
+## Logistics and Real Estate
+
+You manage warehouses, track shipments, and maintain property portfolios within the same interface.
+
+```mermaid
+graph LR
+    A[Purchase Order] --> B[Warehouse Receipt]
+    B --> C[Inventory Update]
+    C --> D[Project Allocation]
+```
+
+## Getting Started
+
+Follow these steps to activate the modules you need.
+
+<Steps>
+  <Step title="Enable Modules" icon="toggle-right">
+    Go to Settings and select the modules that match your business.
+  </Step>
+  <Step title="Import Data" icon="upload">
+    Use the import wizard to bring in existing accounts, employees, or project lists.
+  </Step>
+  <Step title="Set Permissions" icon="shield">
+    Assign role-based access so each team sees only the data they need.
+  </Step>
+</Steps>
+
+You now have a working foundation. Continue exploring each module in detail to customize fields, workflows, and reports for your organization.

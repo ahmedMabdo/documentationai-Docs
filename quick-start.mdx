@@ -1,0 +1,86 @@
+---
+title: Quick Start Guide
+description: Get up and running with AccFlex ERP in minutes by setting up your account and creating your first project.
+---
+
+## Prerequisites
+
+<Callout kind="info">
+  Before you begin, ensure you have a valid email address and access to your company's basic information including legal name, address, and tax details.
+</Callout>
+
+## Create Your AccFlex Account
+
+Follow these steps to set up your Hadafsolutions account and launch AccFlex ERP.
+
+<Steps>
+  <Step title="Sign up for an account" icon="user-plus">
+    Visit the AccFlex registration page and enter your business email. You will receive a verification link within two minutes.
+
+    ````bash
+    # Example API registration call
+    curl -X POST https://api.example.com/auth/register \
+      -H "Content-Type: application/json" \
+      -d '{"email":"admin@company.com","company":"Acme Corp"}'
+    ````
+  </Step>
+  <Step title="Verify and activate" icon="check-circle">
+    Click the verification link in your inbox. Set a strong password that includes at least 12 characters with mixed case and symbols.
+  </Step>
+</Steps>
+
+## Initial Company Setup
+
+Configure your ERP environment with core business data.
+
+<Tabs>
+  <Tab title="Web Dashboard" icon="monitor">
+    Log in and complete the company profile wizard. Enter your legal entity details, fiscal year start date, and default currency.
+
+    ````json
+    {
+      "companyName": "Acme Corporation",
+      "taxId": "123456789",
+      "currency": "USD",
+      "fiscalYearStart": "2024-01-01"
+    }
+    ````
+  </Tab>
+  <Tab title="Mobile App" icon="smartphone">
+    Download the AccFlex mobile app and scan the QR code shown in the web dashboard to sync your initial configuration.
+  </Tab>
+</Tabs>
+
+## Navigate the Main Dashboard
+
+After setup, you land on the unified dashboard showing real-time KPIs for all modules.
+
+<Columns cols={2}>
+  <Card title="Financial Overview" icon="bar-chart" href="#financial">
+    View cash flow, receivables, and payables at a glance.
+  </Card>
+  <Card title="HR & Payroll" icon="users" href="#hr">
+    Monitor employee attendance and upcoming payroll runs.
+  </Card>
+</Columns>
+
+## Add Users and Assign Roles
+
+Invite team members and control access using role-based permissions.
+
+<Expandable title="Role permission matrix" default-open="false">
+  - **Admin**: Full access to all modules and settings
+  - **Accountant**: Access to General Ledger and Reports only
+  - **HR Manager**: Manage employee records and payroll processing
+</Expandable>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="General Accounting" icon="book-open" href="/albramj/general-accounting" horizontal>
+    Learn how to record journal entries and generate financial statements.
+  </Card>
+  <Card title="Ready Mix Module" icon="settings" href="/qtaaat-alaamal/ready-mix" horizontal>
+    Configure production tracking for concrete and construction projects.
+  </Card>
+</Columns>
